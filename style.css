@@ -1,0 +1,19 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:#0f1d19;color:#e9efe9;line-height:1.6}
+a{color:#f0c46a}
+.wrap{max-width:760px;margin:0 auto;padding:28px 20px 60px}
+header{display:flex;align-items:center;gap:12px;margin-bottom:28px}
+.logo{width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,#f7d58c,#c9952f);display:grid;place-items:center;font-weight:900;color:#1d1405;font-size:20px}
+header b{font-size:20px;letter-spacing:.3px}
+header nav{margin-left:auto;display:flex;gap:16px;font-size:14px}
+header nav a{color:#cfd8d4;text-decoration:none;white-space:nowrap}
+h1{font-size:30px;line-height:1.2;margin-bottom:10px}
+h2{font-size:20px;margin:28px 0 8px;color:#f0c46a}
+p,li{color:#cfd8d4;margin-bottom:10px}
+ul{padding-left:20px}
+.card{background:#152a24;border:1px solid #24453b;border-radius:16px;padding:20px;margin:18px 0}
+.card h3{font-size:19px;margin-bottom:4px;color:#fff}
+.btn{display:inline-block;background:linear-gradient(180deg,#f7d58c,#c9952f);color:#1d1405;font-weight:800;padding:10px 16px;border-radius:10px;text-decoration:none;margin:6px 8px 0 0}
+.muted{font-size:13px;color:#8fa49c}
+footer{margin-top:40px;font-size:13px;color:#8fa49c;border-top:1px solid #24453b;padding-top:16px}
+.lang{font-size:13px;color:#8fa49c;margin-bottom:6px}
