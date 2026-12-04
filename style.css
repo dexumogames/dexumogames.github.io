@@ -79,6 +79,4 @@ body.fx{overflow-x:hidden;background:#0b1714}
 .stat b{display:block;font-size:26px;color:#f0c46a}
 .stat span{font-size:13px;color:#8fa49c}
 @media (prefers-reduced-motion:reduce){.fx *,.fx *::before{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.fx canvas#dust{display:none}}
-
-.stores{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:18px 0}.store img{display:block;height:50px;width:auto}.store.soon{display:inline-flex;align-items:center;height:50px;padding:0 16px;border:1px solid rgba(255,255,255,.25);border-radius:10px;color:rgba(255,255,255,.6);font-size:14px;font-weight:600}
-.hero .stores{justify-content:center}
+.store.txt{display:inline-flex;align-items:center;height:50px;padding:0 18px;background:#000;border:1px solid #a6a6a6;border-radius:10px;color:#fff;text-decoration:none;font-weight:700;font-size:15px}.store.txt::after{content:"App Store'dan İndirin"}
